@@ -1,0 +1,6 @@
+-- nl-slager Server
+local NLCore = exports['nl-core']:GetCoreObject()
+
+CreateThread(function()
+    print('^2[nl-slager]^0 Server geladen')
+end)
