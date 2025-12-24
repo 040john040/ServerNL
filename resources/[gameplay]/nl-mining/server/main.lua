@@ -1,0 +1,6 @@
+-- nl-mining Server
+local NLCore = exports['nl-core']:GetCoreObject()
+
+CreateThread(function()
+    print('^2[nl-mining]^0 Server geladen')
+end)

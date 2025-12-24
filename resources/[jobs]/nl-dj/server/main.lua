@@ -1,0 +1,6 @@
+-- nl-dj Server
+local NLCore = exports['nl-core']:GetCoreObject()
+
+CreateThread(function()
+    print('^2[nl-dj]^0 Server geladen')
+end)
